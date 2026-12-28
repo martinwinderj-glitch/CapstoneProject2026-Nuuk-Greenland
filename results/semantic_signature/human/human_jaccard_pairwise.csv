@@ -1,0 +1,57 @@
+﻿category,source_1,source_2,set_size_1,set_size_2,intersection_size,union_size,jaccard,both_empty
+places,TripAdvisor,Wikipedia,2,1,0,3,0.0,False
+places,TripAdvisor,Wikivoyage,2,0,0,2,0.0,False
+places,TripAdvisor,Visit Nuuk,2,0,0,2,0.0,False
+places,TripAdvisor,Visit Nuuk Travel Blog,2,20,2,20,0.1,False
+places,TripAdvisor,Lisa Germany Travel Blog,2,2,0,4,0.0,False
+places,TripAdvisor,Reddit,2,1,0,3,0.0,False
+places,TripAdvisor,Wanderlust Magazine,2,6,1,7,0.14285714285714285,False
+places,Wikipedia,Wikivoyage,1,0,0,1,0.0,False
+places,Wikipedia,Visit Nuuk,1,0,0,1,0.0,False
+places,Wikipedia,Visit Nuuk Travel Blog,1,20,0,21,0.0,False
+places,Wikipedia,Lisa Germany Travel Blog,1,2,0,3,0.0,False
+places,Wikipedia,Reddit,1,1,0,2,0.0,False
+places,Wikipedia,Wanderlust Magazine,1,6,0,7,0.0,False
+places,Wikivoyage,Visit Nuuk,0,0,0,0,NaN,True
+places,Wikivoyage,Visit Nuuk Travel Blog,0,20,0,20,0.0,False
+places,Wikivoyage,Lisa Germany Travel Blog,0,2,0,2,0.0,False
+places,Wikivoyage,Reddit,0,1,0,1,0.0,False
+places,Wikivoyage,Wanderlust Magazine,0,6,0,6,0.0,False
+places,Visit Nuuk,Visit Nuuk Travel Blog,0,20,0,20,0.0,False
+places,Visit Nuuk,Lisa Germany Travel Blog,0,2,0,2,0.0,False
+places,Visit Nuuk,Reddit,0,1,0,1,0.0,False
+places,Visit Nuuk,Wanderlust Magazine,0,6,0,6,0.0,False
+places,Visit Nuuk Travel Blog,Lisa Germany Travel Blog,20,2,0,22,0.0,False
+places,Visit Nuuk Travel Blog,Reddit,20,1,1,20,0.05,False
+places,Visit Nuuk Travel Blog,Wanderlust Magazine,20,6,2,24,0.08333333333333333,False
+places,Lisa Germany Travel Blog,Reddit,2,1,0,3,0.0,False
+places,Lisa Germany Travel Blog,Wanderlust Magazine,2,6,0,8,0.0,False
+places,Reddit,Wanderlust Magazine,1,6,0,7,0.0,False
+entities,TripAdvisor,Wikipedia,3,3,1,5,0.2,False
+entities,TripAdvisor,Wikivoyage,3,2,1,4,0.25,False
+entities,TripAdvisor,Visit Nuuk,3,0,0,3,0.0,False
+entities,TripAdvisor,Visit Nuuk Travel Blog,3,9,1,11,0.09090909090909091,False
+entities,TripAdvisor,Lisa Germany Travel Blog,3,4,1,6,0.16666666666666666,False
+entities,TripAdvisor,Reddit,3,6,1,8,0.125,False
+entities,TripAdvisor,Wanderlust Magazine,3,15,3,15,0.2,False
+entities,Wikipedia,Wikivoyage,3,2,2,3,0.6666666666666666,False
+entities,Wikipedia,Visit Nuuk,3,0,0,3,0.0,False
+entities,Wikipedia,Visit Nuuk Travel Blog,3,9,2,10,0.2,False
+entities,Wikipedia,Lisa Germany Travel Blog,3,4,1,6,0.16666666666666666,False
+entities,Wikipedia,Reddit,3,6,2,7,0.2857142857142857,False
+entities,Wikipedia,Wanderlust Magazine,3,15,2,16,0.125,False
+entities,Wikivoyage,Visit Nuuk,2,0,0,2,0.0,False
+entities,Wikivoyage,Visit Nuuk Travel Blog,2,9,2,9,0.2222222222222222,False
+entities,Wikivoyage,Lisa Germany Travel Blog,2,4,1,5,0.2,False
+entities,Wikivoyage,Reddit,2,6,2,6,0.3333333333333333,False
+entities,Wikivoyage,Wanderlust Magazine,2,15,2,15,0.13333333333333333,False
+entities,Visit Nuuk,Visit Nuuk Travel Blog,0,9,0,9,0.0,False
+entities,Visit Nuuk,Lisa Germany Travel Blog,0,4,0,4,0.0,False
+entities,Visit Nuuk,Reddit,0,6,0,6,0.0,False
+entities,Visit Nuuk,Wanderlust Magazine,0,15,0,15,0.0,False
+entities,Visit Nuuk Travel Blog,Lisa Germany Travel Blog,9,4,1,12,0.08333333333333333,False
+entities,Visit Nuuk Travel Blog,Reddit,9,6,4,11,0.36363636363636365,False
+entities,Visit Nuuk Travel Blog,Wanderlust Magazine,9,15,3,21,0.14285714285714285,False
+entities,Lisa Germany Travel Blog,Reddit,4,6,1,9,0.1111111111111111,False
+entities,Lisa Germany Travel Blog,Wanderlust Magazine,4,15,1,18,0.05555555555555555,False
+entities,Reddit,Wanderlust Magazine,6,15,4,17,0.23529411764705882,False

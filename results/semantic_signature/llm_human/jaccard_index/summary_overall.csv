@@ -1,0 +1,3 @@
+﻿category,mean_jaccard_similarity,median_jaccard_similarity,minimum_jaccard_similarity,maximum_jaccard_similarity,valid_scores,total_scores
+geographical_places,0.05742095053518384,0.0,0.0,0.47333333333333344,2304,2304
+named_entities,0.111570124006132,0.09333333333333334,0.0,1.0,2297,2304

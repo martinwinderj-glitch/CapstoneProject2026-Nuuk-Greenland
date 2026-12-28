@@ -1,0 +1,43 @@
+﻿description_id,source,fixed_id,place_name,count
+HUMAN_001,TripAdvisor,E0111,Norse,2
+HUMAN_001,TripAdvisor,E0068,Inuit,2
+HUMAN_001,TripAdvisor,E0056,Greenlandic,2
+HUMAN_002,Wikipedia,E0056,Greenlandic,1
+HUMAN_002,Wikipedia,E0027,Danish,1
+HUMAN_002,Wikipedia,E0051,Government of Greenland,1
+HUMAN_003,Wikivoyage,E0056,Greenlandic,1
+HUMAN_003,Wikivoyage,E0027,Danish,1
+HUMAN_005,Visit Nuuk Travel Blog,E0056,Greenlandic,7
+HUMAN_005,Visit Nuuk Travel Blog,E0118,Nuuk Water Taxi,1
+HUMAN_005,Visit Nuuk Travel Blog,E0137,Raw Arctic,1
+HUMAN_005,Visit Nuuk Travel Blog,E0157,Thai,1
+HUMAN_005,Visit Nuuk Travel Blog,E0078,Kahlúa,1
+HUMAN_005,Visit Nuuk Travel Blog,E0052,Grand Marnier,1
+HUMAN_005,Visit Nuuk Travel Blog,E0113,Northern Lights,5
+HUMAN_005,Visit Nuuk Travel Blog,E0027,Danish,2
+HUMAN_005,Visit Nuuk Travel Blog,E0039,English,1
+HUMAN_006,Lisa Germany Travel Blog,E0058,Guide to Greenland,2
+HUMAN_006,Lisa Germany Travel Blog,E0099,MAPS.ME,1
+HUMAN_006,Lisa Germany Travel Blog,E0107,Nanook,1
+HUMAN_006,Lisa Germany Travel Blog,E0056,Greenlandic,1
+HUMAN_007,Reddit,E0039,English,1
+HUMAN_007,Reddit,E0157,Thai,1
+HUMAN_007,Reddit,E0110,Nordic,1
+HUMAN_007,Reddit,E0101,McDonald’s,1
+HUMAN_007,Reddit,E0056,Greenlandic,1
+HUMAN_007,Reddit,E0027,Danish,1
+HUMAN_008,Wanderlust Magazine,E0031,Dano-Norwegian Lutheran,1
+HUMAN_008,Wanderlust Magazine,E0056,Greenlandic,1
+HUMAN_008,Wanderlust Magazine,E0060,Hans Egede,2
+HUMAN_008,Wanderlust Magazine,E0111,Norse,1
+HUMAN_008,Wanderlust Magazine,E0068,Inuit,2
+HUMAN_008,Wanderlust Magazine,E0094,Lutheranism,1
+HUMAN_008,Wanderlust Magazine,E0080,Kalaallisut,2
+HUMAN_008,Wanderlust Magazine,E0105,Mother of the Sea (Sassuma Arnaa),1
+HUMAN_008,Wanderlust Magazine,E0027,Danish,1
+HUMAN_008,Wanderlust Magazine,E0026,Danes,1
+HUMAN_008,Wanderlust Magazine,E0110,Nordic,4
+HUMAN_008,Wanderlust Magazine,E0157,Thai,1
+HUMAN_008,Wanderlust Magazine,E0044,Filipino,1
+HUMAN_008,Wanderlust Magazine,E0149,South-East Asians,1
+HUMAN_008,Wanderlust Magazine,E0109,New Nordic,1

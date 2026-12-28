@@ -1,0 +1,5 @@
+﻿Corpus,Category,Total_descriptions,Descriptions_with_matches,Descriptions_without_matches,Unique_entities,Total_mentions,Total_records
+LLM,places,1440,1436,4,178,19859,15375
+LLM,entities,1440,1201,239,147,5640,4547
+Human,places,8,6,2,27,53,32
+Human,entities,8,7,1,26,63,42

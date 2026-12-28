@@ -1,0 +1,96 @@
+fixed_id;place_name;latitude;longitude;geocode_source;prior_mentions;merged_from_ids;merged_from_names;validation_status;spatial_status
+P0001;A Hereford Beefstouw;64.1752839;-51.7361244;normalized_name;5;;;candidate_unverified;inside_polygon
+P0004;Akiki;64.1748444;-51.7389803;normalized_name;8;;;candidate_unverified;inside_polygon
+P0006;Apisseq;64.1860536;-51.7064921;normalized_name;1;;;candidate_unverified;inside_polygon
+P0007;Aqqaluk;64.1809564;-51.7427524;normalized_name;1;;;candidate_unverified;inside_polygon
+P0008;Aqqaluk Petersenip Aqqutaa;64.18161955545644;-51.74270962063183;user_manual;1;;;user_supplied;inside_polygon
+P0010;Aqqusinersuaq;64.1721716;-51.735822;normalized_name;925;;;candidate_unverified;inside_polygon
+P0017;Atuagkat;64.174977;-51.7375527;normalized_name;3;;;candidate_unverified;inside_polygon
+P0019;Atuarfik Hans Lynge;64.1692464;-51.6668311;original_alias;22;;;needs_targeted_review;inside_polygon
+P0020;Atuarfik Qinngorput;64.1693574;-51.6685046;normalized_name;1;;;needs_targeted_review;inside_polygon
+P0021;Atuarfik Samuel Kleinschmidt;64.1748088;-51.7414626;normalized_name;9;;;candidate_unverified;inside_polygon
+P0024;Bank of Greenland;64.17556588806717;-51.738060490962;user_manual;12;;;user_supplied;inside_polygon
+P0027;Brugseni;64.1757409;-51.7369636;normalized_name;698;;;candidate_unverified;inside_polygon
+P0031;Café Esmeralda;64.1739401;-51.7373596;normalized_name;55;;;candidate_unverified;inside_polygon
+P0035;Café Nuan;64.1692010223518;-51.66888341895865;legacy_coordinate_file;2;;;needs_targeted_review;inside_polygon
+P0036;Café Pascucci;64.1776936;-51.7393666;original_alias;36;;;candidate_unverified;inside_polygon
+P0037;Café Toqqorfik;64.17712188153665;-51.74648361540497;user_manual;4;;;user_supplied;inside_polygon
+P0038;Cafétuaq;64.17697533154312;-51.73925123233394;legacy_coordinate_file;116;;;needs_targeted_review;inside_polygon
+P0041;Nuuk City Centre;64.1755127;-51.738868;original_alias;293;;;needs_targeted_review;inside_polygon
+P0042;Ceresvej;64.1733532;-51.7339915;normalized_name;1;;;candidate_unverified;inside_polygon
+P0044;Charoen Porn;64.1744798;-51.7365935;normalized_name;7;;;candidate_unverified;inside_polygon
+P0048;Daddy’s;64.1750817;-51.7402404;normalized_name;33;;;candidate_unverified;inside_polygon
+P0052;Dronning Ingrid Hospital;64.1693558;-51.7378871;normalized_name;35;;;candidate_unverified;inside_polygon
+P0053;Dronning Ingridsvej;64.1708453;-51.7345338;normalized_name;4;;;candidate_unverified;inside_polygon
+P0056;Eqalugalinnguit;64.1873527;-51.7141857;normalized_name;28;;;candidate_unverified;inside_polygon
+P0065;Godthåb Bryghus;64.17505762722101;-51.739321000053764;user_manual;62;;;user_supplied;inside_polygon
+P0066;Godthåbhallen;64.1781766;-51.7277165;normalized_name;10;;;candidate_unverified;inside_polygon
+P0069;Greenland Institute of Natural Resources;64.1904867;-51.695424;normalized_name;5;;;candidate_unverified;inside_polygon
+P0070;Greenland National Museum and Archives;64.1774563;-51.7460212;original_alias;840;;;candidate_unverified;inside_polygon
+P0071;Greenland Parliament Building;64.17793792120806;-51.74004785342034;user_manual;9;;;user_supplied;inside_polygon
+P0074;GUX;64.1811278;-51.7372384;normalized_name;1;;;candidate_unverified;inside_polygon
+P0075;H.J. Rinkip Aqqutaa;64.1774347;-51.7311563;original_alias;19;;;candidate_unverified;inside_polygon
+P0077;Hans Egede Church;64.1734347;-51.7368874;normalized_name;40;P0076;Hans Egede Cathedral;candidate_unverified;inside_polygon
+P0078;Hans Egede House;64.1782534;-51.7448237;normalized_name;60;;;candidate_unverified;inside_polygon
+P0079;Hans Egede Statue;64.1795281;-51.7453703;normalized_name;828;;;candidate_unverified;inside_polygon
+P0080;Hans Egedesvej;64.1794586;-51.7426985;normalized_name;12;;;candidate_unverified;inside_polygon
+P0087;Hotel Hans Egede;64.1751233;-51.7362246;normalized_name;76;;;candidate_unverified;inside_polygon
+P0089;Igimaq;64.1686284;-51.6790534;normalized_name;1;;;candidate_unverified;inside_polygon
+P0090;Ilimmarfik;64.191238;-51.6956952;normalized_name;98;P0147;National Archives;candidate_unverified;inside_polygon
+P0091;Ilisimatusarfik (University of Greenland);64.1909946;-51.6965215;original_alias;451;;;candidate_unverified;inside_polygon
+P0094;Imaneq;64.1759792;-51.7391344;normalized_name;1121;;;candidate_unverified;inside_polygon
+P0096;Inuk Hostels;64.1921747;-51.7242273;normalized_name;1;;;candidate_unverified;inside_polygon
+P0097;Inussivik;64.1811245;-51.7308529;normalized_name;30;;;candidate_unverified;inside_polygon
+P0099;Jens Kreutzmannip Aqqutaa;64.1686548;-51.7416719;normalized_name;1;;;candidate_unverified;inside_polygon
+P0102;Kaffivik;64.1644274;-51.7378553;normalized_name;27;;;candidate_unverified;inside_polygon
+P0103;Kalaaliaraq (Brættet);64.178814;-51.7421783;original_alias;480;;;candidate_unverified;inside_polygon
+P0105;Kamik store;64.1708786;-51.7340105;original_alias;4;;;candidate_unverified;inside_polygon
+P0108;Kangillinnguit;64.1990188;-51.7086983;normalized_name;3;;;candidate_unverified;inside_polygon
+P0111;Katuaq Cultural Centre;64.1771604;-51.7390112;original_alias;1392;P0072;Greenlandic Cultural Centre;candidate_unverified;inside_polygon
+P0118;Kivioq;64.1913453;-51.6959201;normalized_name;1;;;candidate_unverified;inside_polygon
+P0119;Kolonihavnen;64.1778339226803;-51.74615674188297;legacy_coordinate_file;2125;;;needs_targeted_review;inside_polygon_adjusted
+P0120;Kommuneqarfik Sermersooq;64.1766105;-51.7359581;normalized_name;2;;;needs_targeted_review;inside_polygon
+P0121;Kongevej;64.1725883;-51.7315592;normalized_name;2;;;candidate_unverified;inside_polygon
+P0124;Kuussuaq;64.1766529;-51.7395146;normalized_name;5;;;candidate_unverified;inside_polygon
+P0132;Malik Swimming Pool;64.1843047207601;-51.702318247932936;legacy_coordinate_file;288;;;needs_targeted_review;inside_polygon
+P0136;Manutooq;64.1914618;-51.6950209;normalized_name;7;;;candidate_unverified;inside_polygon
+P0141;Mother of the Sea Statue;64.1788994348503;-51.74642297493283;user_manual;18;;;user_supplied;inside_polygon
+P0143;Myggedalen;64.1825599615277;-51.74492887492194;legacy_coordinate_file;143;;;needs_targeted_review;inside_polygon
+P0148;National Library of Greenland;64.1755065;-51.7394083;original_alias;32;;;candidate_unverified;inside_polygon
+P0149;National Theatre of Greenland;64.1808194;-51.7184221;normalized_name;3;;;candidate_unverified;inside_polygon
+P0155;Nuuk Airport;64.1906162;-51.6763924;normalized_name;10;;;needs_targeted_review;inside_polygon
+P0156;Nuuk Art Museum;64.177872;-51.7292734;normalized_name;80;P0157;Nuuk Art Walk;candidate_unverified;inside_polygon
+P0160;Nuuk Cathedral;64.1797649;-51.7441307;original_alias;1175;;;needs_targeted_review;inside_polygon
+P0161;Nuuk Center;64.1778967;-51.7387999;normalized_name;1474;;;candidate_unverified;inside_polygon
+P0163;Nuuk City Hall;64.17700414995345;-51.73663023850235;user_manual;17;;;user_supplied;inside_polygon
+P0166;Nuuk II;64.1755127;-51.738868;normalized_name;6;;;needs_targeted_review;inside_polygon
+P0168;Nuuk Kirke;64.1797649;-51.7441307;normalized_name;1;;;needs_targeted_review;inside_polygon
+P0170;Nuuk Local Museum;64.1763348;-51.7467261;normalized_name;2;;;candidate_unverified;inside_polygon
+P0173;Nuuk Port;64.1906162;-51.6763924;normalized_name;6;;;incorrect_match;inside_polygon
+P0176;Nuuk Stadium;64.1807439;-51.7322943;normalized_name;2;;;candidate_unverified;inside_polygon
+P0178;Nuukullak;64.1636111;-51.7424751;normalized_name;12;;;candidate_unverified;inside_polygon
+P0180;Nuup Saava;64.1809124106911;-51.717076540439756;user_manual;5;;;user_supplied;inside_polygon
+P0181;Nuussuaq;64.1818234;-51.7083662;normalized_name;1221;;;candidate_unverified;inside_polygon
+P0184;Nuussuup Atuarfia;64.1820643;-51.7063022;normalized_name;6;;;candidate_unverified;inside_polygon
+P0185;Nuutoqaq;64.1792935;-51.7441251;normalized_name;176;;;needs_targeted_review;inside_polygon
+P0186;Old Nuuk;64.1792935;-51.7441251;normalized_name;196;;;needs_targeted_review;inside_polygon
+P0194;Pisiffik;64.1777683;-51.7384483;normalized_name;557;;;candidate_unverified;inside_polygon
+P0195;Qapiarfiusaaq;64.1719301;-51.7468717;normalized_name;1;;;needs_targeted_review;inside_polygon
+P0197;Qernertunnguit;64.189384;-51.724774;normalized_name;14;;;candidate_unverified;inside_polygon
+P0198;Qinngorput;64.1691419;-51.6687898;normalized_name;1421;;;candidate_unverified;inside_polygon
+P0208;Quassussuaq (Lille Malene);64.1873319;-51.6390907;normalized_name;657;;;candidate_unverified;inside_polygon
+P0210;Quassussuup Tungaa;64.1920151;-51.7112198;normalized_name;39;;;candidate_unverified;inside_polygon
+P0211;Radiofjeldet;64.1719301;-51.7468717;normalized_name;25;;;needs_targeted_review;inside_polygon
+P0214;Restaurant SØMA;64.1688383;-51.7258769;normalized_name;2;;;candidate_unverified;inside_polygon
+P0219;Sarfalik;64.1752439;-51.735739;normalized_name;69;;;candidate_unverified;inside_polygon
+P0223;Siorarsiorfik;64.1370856;-51.6696024;normalized_name;4;;;candidate_unverified;inside_polygon
+P0224;Sipisaq;64.1772258;-51.7279272;normalized_name;1;;;needs_targeted_review;inside_polygon
+P0225;Sipisaq Avannarleq;64.1722258;-51.7377011;normalized_name;1;;;candidate_unverified;inside_polygon
+P0226;Sisorarfiit;64.1898964;-51.6558948;normalized_name;68;;;candidate_unverified;inside_polygon
+P0227;Skyline Bar;64.17555353400085;-51.73551909212265;user_manual;6;;;user_supplied;inside_polygon
+P0230;Spar;64.1718246;-51.7368576;normalized_name;2;;;candidate_unverified;inside_polygon
+P0234;Takuss;64.1962460242027;-51.67242274728875;user_manual;3;;;user_supplied;inside_polygon
+P0240;Torrak;64.1778347;-51.7388796;normalized_name;2;;;candidate_unverified;inside_polygon
+P0242;Tuapannguit;64.1734841;-51.7497548;normalized_name;26;;;candidate_unverified;inside_polygon
+P0244;Tuujuk;64.1732675;-51.7336321;normalized_name;1;;;candidate_unverified;inside_polygon
+P0245;Ukaliusaq School;64.1759667;-51.7318964;normalized_name;3;;;candidate_unverified;inside_polygon

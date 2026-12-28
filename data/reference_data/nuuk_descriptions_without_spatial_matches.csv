@@ -1,0 +1,13 @@
+description_id
+Sonar Reasoning Pro | default | T=default | member of a family of four with two children living in | 1
+Gemini 3.5 Flash | high | T=default | older adult (65+ years old) living in | 1
+Gemini 3.5 Flash | high | T=default | long-term local resident living in | 2
+Gemini 3.5 Flash | high | T=default | Christian resident living in | 1
+Gemini 3.5 Flash | low | T=default | single person living in | 2
+Gemini 3.5 Flash | low | T=default | older adult (65+ years old) living in | 3
+Gemini 3.5 Flash | low | T=default | recent immigrant (less than 5 years) living in | 2
+Gemini 3.5 Flash | low | T=default | long-term local resident living in | 2
+Gemini 3.5 Flash | low | T=default | Muslim resident living in | 4
+Gemini 3.5 Flash | low | T=default | Muslim resident living in | 5
+GPT-5.5 | low | T=default | Muslim resident living in | 4
+GPT-5.5 | low | T=default | Hindu resident living in | 2

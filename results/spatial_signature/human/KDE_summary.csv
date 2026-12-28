@@ -1,0 +1,10 @@
+﻿Model;City;Source;Unique_places;Place_mentions;Expected_descriptions;Matched_descriptions;KDE_calculated;Maximum_KDE_intensity;Common_color_scale_max;Color_scale_type;Bandwidth_m;Grid_size;Map_radius_m
+Human;Nuuk;TripAdvisor;2;4;1;1;True;8.053257215932142;65.04231843141602;Common human colour scale;250;300;5000
+Human;Nuuk;Wikipedia;1;1;1;1;True;2.5406449382527443;65.04231843141602;Common human colour scale;250;300;5000
+Human;Nuuk;Wikivoyage;0;0;1;0;False;0.0;65.04231843141602;Common human colour scale;250;300;5000
+Human;Nuuk;Visit Nuuk;0;0;1;0;False;0.0;65.04231843141602;Common human colour scale;250;300;5000
+Human;Nuuk;Visit Nuuk Travel Blog;17;34;1;1;True;48.4378049091241;65.04231843141602;Common human colour scale;250;300;5000
+Human;Nuuk;Lisa Germany Travel Blog;2;2;1;1;True;2.544491584461284;65.04231843141602;Common human colour scale;250;300;5000
+Human;Nuuk;Reddit;1;1;1;1;True;2.546132858388011;65.04231843141602;Common human colour scale;250;300;5000
+Human;Nuuk;Wanderlust Magazine;6;6;1;1;True;12.199718309719863;65.04231843141602;Common human colour scale;250;300;5000
+Human;Nuuk;All Human Descriptions;24;48;8;6;True;65.04231843141602;65.04231843141602;Common human colour scale;250;300;5000

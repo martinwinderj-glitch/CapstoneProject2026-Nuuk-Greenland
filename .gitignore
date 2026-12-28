@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+embedding_cache*/
+*.sqlite
+*.sqlite3
+*.zip
+.DS_Store
+Thumbs.db

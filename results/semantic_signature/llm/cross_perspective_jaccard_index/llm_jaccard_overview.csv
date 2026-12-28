@@ -1,0 +1,3 @@
+﻿category,configuration_perspective_groups,valid_group_means,overall_mean_jaccard,median_group_jaccard,valid_pairs,undefined_pairs
+entities,288,281,0.308349684999995,0.3027332471450118,2687,193
+places,288,288,0.48453960843197297,0.4838870851370851,2880,0

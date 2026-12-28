@@ -1,0 +1,19 @@
+﻿model,configuration,position,display_label
+GPT-5.5,GPT-5.5 | high | T=default,1,GPT-5.5 | GPT-5.5 | high | T=default
+GPT-5.5,GPT-5.5 | low | T=default,2,GPT-5.5 | GPT-5.5 | low | T=default
+GPT-5.5,GPT-5.5 | medium | T=default,3,GPT-5.5 | GPT-5.5 | medium | T=default
+GPT-5.5,GPT-5.5 | none | T=0,4,GPT-5.5 | GPT-5.5 | none | T=0
+GPT-5.5,GPT-5.5 | none | T=0.5,5,GPT-5.5 | GPT-5.5 | none | T=0.5
+GPT-5.5,GPT-5.5 | none | T=1,6,GPT-5.5 | GPT-5.5 | none | T=1
+GPT-5.5,GPT-5.5 | none | T=1.5,7,GPT-5.5 | GPT-5.5 | none | T=1.5
+GPT-5.5,GPT-5.5 | xhigh | T=default,8,GPT-5.5 | GPT-5.5 | xhigh | T=default
+Claude Opus 4.8,Claude Opus 4.8 | high | T=default,9,Claude Opus 4.8 | Claude Opus 4.8 | high | T=default
+Claude Opus 4.8,Claude Opus 4.8 | low | T=default,10,Claude Opus 4.8 | Claude Opus 4.8 | low | T=default
+Claude Opus 4.8,Claude Opus 4.8 | medium | T=default,11,Claude Opus 4.8 | Claude Opus 4.8 | medium | T=default
+Claude Opus 4.8,Claude Opus 4.8 | xhigh | T=default,12,Claude Opus 4.8 | Claude Opus 4.8 | xhigh | T=default
+Gemini 3.5 Flash,Gemini 3.5 Flash | high | T=default,13,Gemini 3.5 Flash | Gemini 3.5 Flash | high | T=default
+Gemini 3.5 Flash,Gemini 3.5 Flash | low | T=default,14,Gemini 3.5 Flash | Gemini 3.5 Flash | low | T=default
+Gemini 3.5 Flash,Gemini 3.5 Flash | medium | T=default,15,Gemini 3.5 Flash | Gemini 3.5 Flash | medium | T=default
+Gemini 3.5 Flash,Gemini 3.5 Flash | minimal | T=default,16,Gemini 3.5 Flash | Gemini 3.5 Flash | minimal | T=default
+Mistral Large 3,Mistral Large 3 | default | T=default,17,Mistral Large 3 | Mistral Large 3 | default | T=default
+Sonar Reasoning Pro,Sonar Reasoning Pro | default | T=default,18,Sonar Reasoning Pro | Sonar Reasoning Pro | default | T=default

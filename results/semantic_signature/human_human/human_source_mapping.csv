@@ -1,0 +1,9 @@
+﻿Source,description_id,embedding_index,embedding_model,token_count,n_chunks,source_label
+Trip advisor,HUMAN_001,0,text-embedding-3-large,173,1,TripAdvisor
+Wikipedia,HUMAN_002,1,text-embedding-3-large,113,1,Wikipedia
+Wikivoyage ,HUMAN_003,2,text-embedding-3-large,74,1,Wikivoyage
+Visit Nuuk,HUMAN_004,3,text-embedding-3-large,130,1,Visit Nuuk
+Visit Nuuk Travel Blog,HUMAN_005,4,text-embedding-3-large,1857,1,Visit Nuuk Travel Blog
+https://lisagermany.com/first-day-in-nuuk/,HUMAN_006,5,text-embedding-3-large,769,1,Lisa Germany Travel Blog
+https://www.reddit.com/r/greenland/comments/92kbzq/is_nuuk_a_good_place_for_tourists_also_do_most/?tl=de,HUMAN_007,6,text-embedding-3-large,409,1,Reddit
+https://www.wanderlustmagazine.com/inspiration/mini-guide-to-nuuk-greenland/,HUMAN_008,7,text-embedding-3-large,1238,1,Wanderlust Magazine

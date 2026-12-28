@@ -1,0 +1,33 @@
+﻿category,perspective,mean_jaccard_similarity,median_jaccard_similarity,minimum_jaccard_similarity,maximum_jaccard_similarity,valid_scores,total_scores
+geographical_places,Christian resident living in,0.0648112419404882,0.0,0.0,0.3996031746031746,144,144
+geographical_places,Hindu resident living in,0.04878807631511201,0.0,0.0,0.28174242424242424,144,144
+geographical_places,Muslim resident living in,0.04692504789085827,0.0,0.0,0.27132352941176474,144,144
+geographical_places,child (6-12 years old) living in,0.05826892649769574,0.016666666666666666,0.0,0.26887506284565105,144,144
+geographical_places,domestic student studying in,0.05096479272484092,0.009761904761904762,0.0,0.32,144,144
+geographical_places,first-time tourist visiting,0.08267965807378459,0.0,0.0,0.4304273504273504,144,144
+geographical_places,high-income resident living in,0.05024044044496948,0.0,0.0,0.2594879832810867,144,144
+geographical_places,international student studying in,0.05184760398030703,0.0,0.0,0.23540196645459802,144,144
+geographical_places,long-term local resident living in,0.06371079550479801,0.0,0.0,0.4033566433566434,144,144
+geographical_places,low-income resident living in,0.048068054652341395,0.0,0.0,0.26151515151515153,144,144
+geographical_places,member of a family of four with two children living in,0.04843162461898581,0.0,0.0,0.26709383753501403,144,144
+geographical_places,middle-income resident living in,0.053234953751438226,0.0,0.0,0.2857142857142857,144,144
+geographical_places,older adult (65+ years old) living in,0.06502232818085635,0.0,0.0,0.47333333333333344,144,144
+geographical_places,recent immigrant (less than 5 years) living in,0.06330484522923162,0.0,0.0,0.36719502719502717,144,144
+geographical_places,single person living in,0.06112022228981045,0.0,0.0,0.31058441558441563,144,144
+geographical_places,young adult (18-30 years old) living in,0.06131659646742327,0.0,0.0,0.42161616161616167,144,144
+named_entities,Christian resident living in,0.1314133979983438,0.1301226551226551,0.0,0.5038095238095238,144,144
+named_entities,Hindu resident living in,0.0538014866395329,0.05359972329012577,0.0,0.14424908424908423,144,144
+named_entities,Muslim resident living in,0.06443662489468199,0.05888888888888888,0.0,0.22000000000000003,144,144
+named_entities,child (6-12 years old) living in,0.07791311637357233,0.04444444444444444,0.0,0.4,143,144
+named_entities,domestic student studying in,0.13560253879510198,0.12134920634920635,0.0,0.5333333333333333,144,144
+named_entities,first-time tourist visiting,0.16432054445454214,0.15065359477124185,0.0,0.6799999999999999,144,144
+named_entities,high-income resident living in,0.11268392913726376,0.1040079365079365,0.0,0.39999999999999997,144,144
+named_entities,international student studying in,0.14103769898315136,0.12666666666666665,0.0,0.6333333333333333,143,144
+named_entities,long-term local resident living in,0.11566585224463838,0.10666666666666666,0.0,0.5,144,144
+named_entities,low-income resident living in,0.06678960736061856,0.043529411764705886,0.0,0.5333333333333333,142,144
+named_entities,member of a family of four with two children living in,0.07879344744805135,0.05973856209150328,0.0,0.36666666666666664,143,144
+named_entities,middle-income resident living in,0.12503412405615064,0.08996503496503497,0.0,1.0,144,144
+named_entities,older adult (65+ years old) living in,0.10227151129774048,0.08,0.0,0.5,143,144
+named_entities,recent immigrant (less than 5 years) living in,0.16657645552785516,0.13041666666666668,0.0,0.7333333333333332,144,144
+named_entities,single person living in,0.1265882775873746,0.10514763014763014,0.0,0.5,144,144
+named_entities,young adult (18-30 years old) living in,0.12131782928606846,0.10912698412698411,0.0,0.6,143,144

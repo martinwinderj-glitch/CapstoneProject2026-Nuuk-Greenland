@@ -1,0 +1,17 @@
+﻿category,source,unique_entities,empty_set
+places,TripAdvisor,2,False
+places,Wikipedia,1,False
+places,Wikivoyage,0,True
+places,Visit Nuuk,0,True
+places,Visit Nuuk Travel Blog,20,False
+places,Lisa Germany Travel Blog,2,False
+places,Reddit,1,False
+places,Wanderlust Magazine,6,False
+entities,TripAdvisor,3,False
+entities,Wikipedia,3,False
+entities,Wikivoyage,2,False
+entities,Visit Nuuk,0,True
+entities,Visit Nuuk Travel Blog,9,False
+entities,Lisa Germany Travel Blog,4,False
+entities,Reddit,6,False
+entities,Wanderlust Magazine,15,False

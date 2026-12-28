@@ -1,0 +1,21 @@
+﻿perspective,model,configuration,human_source,n_pairs,mean_cosine_similarity,median_cosine_similarity,std_cosine_similarity,minimum_cosine_similarity,maximum_cosine_similarity
+first-time tourist visiting,Claude Opus 4.8,Claude Opus 4.8 | high | T=default,Visit Nuuk Travel Blog,5,0.8350555583058563,0.8346337867978831,0.005117350620027029,0.8294422877012447,0.8424876544347842
+first-time tourist visiting,Claude Opus 4.8,Claude Opus 4.8 | xhigh | T=default,Visit Nuuk Travel Blog,5,0.8330576212707278,0.835452873410931,0.012341145958177693,0.8197740172772452,0.8472729213264817
+first-time tourist visiting,Claude Opus 4.8,Claude Opus 4.8 | medium | T=default,Visit Nuuk Travel Blog,5,0.8237157554735465,0.8240568458852388,0.0028158837059988045,0.819258430542921,0.8271001671724655
+first-time tourist visiting,Mistral Large 3,Mistral Large 3 | default | T=default,Wanderlust Magazine,5,0.8091295460432338,0.8049652680882625,0.012384453865644823,0.7965872428900099,0.8293856763482994
+first-time tourist visiting,Mistral Large 3,Mistral Large 3 | default | T=default,Visit Nuuk Travel Blog,5,0.8069282062115166,0.8088375389539699,0.00650325411699586,0.7982105414099565,0.8127728291216002
+first-time tourist visiting,Claude Opus 4.8,Claude Opus 4.8 | high | T=default,Wanderlust Magazine,5,0.7963533919329708,0.8014201058824705,0.015909135785973492,0.7695868522816115,0.80954059749069
+first-time tourist visiting,Claude Opus 4.8,Claude Opus 4.8 | xhigh | T=default,Wanderlust Magazine,5,0.7947092336607618,0.7877723254219906,0.01234790041160372,0.7846387187975978,0.8128868804168603
+high-income resident living in,Claude Opus 4.8,Claude Opus 4.8 | xhigh | T=default,Wanderlust Magazine,5,0.7936734864761703,0.8006483707498814,0.02357044965397492,0.7590302643856365,0.822420923497009
+first-time tourist visiting,Claude Opus 4.8,Claude Opus 4.8 | medium | T=default,Wanderlust Magazine,5,0.7933107060314599,0.7941341592018324,0.016324330640300807,0.7716325248575385,0.8109386923690013
+first-time tourist visiting,Gemini 3.5 Flash,Gemini 3.5 Flash | high | T=default,Wanderlust Magazine,5,0.7927217325598391,0.8041833384196126,0.026949984618792316,0.7489935555470186,0.8131521709550583
+recent immigrant (less than 5 years) living in,Gemini 3.5 Flash,Gemini 3.5 Flash | medium | T=default,Wanderlust Magazine,5,0.7877340183410351,0.7809980223033196,0.01903514288406062,0.7637620447193586,0.8094692443048582
+long-term local resident living in,Claude Opus 4.8,Claude Opus 4.8 | high | T=default,Wanderlust Magazine,5,0.7855909483538083,0.7881595263645232,0.013086897073682945,0.7677207275990708,0.8005913018285584
+first-time tourist visiting,GPT-5.5,GPT-5.5 | xhigh | T=default,Visit Nuuk Travel Blog,5,0.784925701516026,0.7882675599352674,0.008266897504635636,0.7736697171331679,0.7923178070277622
+recent immigrant (less than 5 years) living in,Claude Opus 4.8,Claude Opus 4.8 | high | T=default,Lisa Germany Travel Blog,5,0.7841774747171538,0.7777453531952795,0.0121057985157717,0.7727635380660715,0.8019028021044032
+recent immigrant (less than 5 years) living in,Gemini 3.5 Flash,Gemini 3.5 Flash | minimal | T=default,Wanderlust Magazine,5,0.7826954835325657,0.7828715486492699,0.011070913667805967,0.770776418360237,0.7956733644634373
+recent immigrant (less than 5 years) living in,Claude Opus 4.8,Claude Opus 4.8 | medium | T=default,Lisa Germany Travel Blog,5,0.7798875111969314,0.7789003825243214,0.009806831578158632,0.7666740929114007,0.7932963716783286
+first-time tourist visiting,Gemini 3.5 Flash,Gemini 3.5 Flash | medium | T=default,Wanderlust Magazine,5,0.7796634266062259,0.7773782842764138,0.008420787454786784,0.7723557569409873,0.7938648429984972
+first-time tourist visiting,Gemini 3.5 Flash,Gemini 3.5 Flash | high | T=default,Visit Nuuk Travel Blog,5,0.7788555107720108,0.7769247620553521,0.018741324932522608,0.7527306345092357,0.7993699570046686
+first-time tourist visiting,Gemini 3.5 Flash,Gemini 3.5 Flash | medium | T=default,Visit Nuuk Travel Blog,5,0.7787483673030238,0.7916851370307161,0.029194942328638694,0.7267486900847683,0.7948070084214399
+recent immigrant (less than 5 years) living in,Claude Opus 4.8,Claude Opus 4.8 | xhigh | T=default,Wanderlust Magazine,5,0.7782716573772619,0.7931414622390924,0.026513558559296862,0.7471352173354227,0.8022875857420027
